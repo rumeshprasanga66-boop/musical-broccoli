@@ -1,0 +1,81 @@
+{
+  "Index": {
+    "meta_title": "VidStack — From Script to Short, to YouTube to Shorts, All in One Place.",
+    "meta_description": "VidStack is the all-in-one AI video automation platform. Turn scripts into shorts, long videos into clips, and auto-publish to TikTok, YouTube, and Instagram."
+  },
+  "Navbar": {
+    "features": "Features",
+    "pricing": "Pricing",
+    "faq": "FAQ"
+  },
+  "Hero": {
+    "title": "From <important>Script to Short</important>, to YouTube to Shorts, All in One Place.",
+    "description": "VidStack is the all-in-one AI video automation platform. One tool, every video need — script to video, long video to shorts, AI avatars, auto-publish, and scheduling.",
+    "primary_button": "Start Creating",
+    "secondary_button": "See Features"
+  },
+  "Features": {
+    "section_subtitle": "Features",
+    "section_title": "One Tool, Every Video Need",
+    "section_description": "Everything you need to automate your video workflow, from first draft to published short.",
+    "feature1_title": "Long Video → Shorts",
+    "feature1_description": "Drop in a YouTube URL or upload a video. AI extracts the best hooks and auto-clips viral moments.",
+    "feature2_title": "Script → Video",
+    "feature2_description": "Type an idea, get a finished video. Hook, body, and CTA written by AI, rendered automatically.",
+    "feature3_title": "Face Tracking Crop",
+    "feature3_description": "Smart 16:9 to 9:16 reframing that keeps the speaker perfectly centered, frame by frame.",
+    "feature4_title": "AI Avatars & Voiceover",
+    "feature4_description": "Generate AI presenters and natural voiceovers in any language — no camera, no mic needed.",
+    "feature5_title": "B-Roll & Subtitles",
+    "feature5_description": "Automatic B-roll matched to your script, plus word-level animated subtitles that boost retention.",
+    "feature6_title": "Auto-Publish & Schedule",
+    "feature6_description": "One click publishes to TikTok, YouTube Shorts, and Instagram — or schedule posts for peak times."
+  },
+  "Pricing": {
+    "section_subtitle": "Pricing",
+    "section_title": "Simple Plans for Every Creator",
+    "section_description": "Start free, scale as you grow. No watermark, cancel anytime.",
+    "button_text": "Get Started"
+  },
+  "PricingPlan": {
+    "starter_plan_name": "Starter",
+    "pro_plan_name": "Pro",
+    "creator_plan_name": "Creator",
+    "starter_plan_description": "For solo creators",
+    "pro_plan_description": "For serious creators",
+    "creator_plan_description": "For power creators",
+    "feature_team_member": "{number} Team Member",
+    "feature_website": "{number} Clips per Month",
+    "feature_storage": "{number} Publishing Platforms",
+    "feature_transfer": "{number} Output Formats",
+    "feature_email_support": "Email Support",
+    "plan_interval_month": "month",
+    "plan_interval_year": "year",
+    "next_renew_date": "Your subscription renews on {date}"
+  },
+  "FAQ": {
+    "question1": "How does VidStack turn a long video into shorts?",
+    "answer1": "Paste a YouTube URL or upload a video. VidStack transcribes it with Whisper, finds the strongest hooks with AI, then auto-clips and reframes the best moments into 9:16 vertical shorts with face tracking.",
+    "question2": "Can I create a video from just a script or idea?",
+    "answer2": "Yes. Type your idea and VidStack's 4-step AI pipeline writes the hook, body, and CTA, generates a voiceover, finds matching B-roll, and renders a ready-to-post video.",
+    "question3": "Which platforms can I publish to?",
+    "answer3": "TikTok, YouTube Shorts, YouTube long-form, and Instagram Reels. You can publish instantly or schedule posts ahead of time.",
+    "question4": "What AI models does VidStack support?",
+    "answer4": "Gemini, GPT-4o, Claude, and DeepSeek. Switch between them per job depending on cost and quality needs.",
+    "question5": "What video formats can I export?",
+    "answer5": "9:16 vertical for Shorts and Reels, 16:9 horizontal for YouTube, and 4:5 square for feeds — all from the same project.",
+    "question6": "Is there a watermark on the free tier?",
+    "answer6": "No. VidStack never adds a watermark on any plan, including the free 30 clips per month tier."
+  },
+  "CTA": {
+    "title": "Ready to automate your video workflow?",
+    "description": "From script to short, to YouTube to Shorts — all in one place.",
+    "button_text": "Get Started Free"
+  },
+  "Footer": {
+    "features": "Features",
+    "pricing": "Pricing",
+    "faq": "FAQ",
+    "footer_text": "© {year} {name}. All rights reserved."
+  }
+}
